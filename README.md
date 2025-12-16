@@ -4,8 +4,8 @@ This repository contains hands-on practice projects for learning and experimenti
 
 ## Focus Areas
 
-- **MVC architecture** (Models, Views, Controllers)  
-- **Routing** and RESTful routes  
-- **Forms and validations**  
-- **CRUD operations**  
+- **MVC architecture** (Models, Views, Controllers)
+- **Routing** and RESTful routes
+- **Forms and validations**
+- **CRUD operations**
 - **Rails console** and server usage
